@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Build a Snowman</string>
+    <string name="title_activity_main">Build a Snowman</string>
+    <string name="package_name">com.vinti.snowman</string>
+    <string name="custom_url_scheme">com.vinti.snowman</string>
+</resources>
